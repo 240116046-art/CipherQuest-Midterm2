@@ -2,7 +2,7 @@
 
 CipherQuest is an educational web application for university students who want short review sessions in computer science, mathematics, science, and history. Students work through five-question chambers, get feedback after every answer, and search a live book catalog for further reading.
 
-- [Canva design reference](https://www.canva.com/d/80h3oxwJo05SmHn)
+- [Canva design reference](https://www.canva.com/design/DAHcpDsSckk/6oBnL31FWQegbZjbMHPECQ)
 - [Live application](https://cipherquest-academy.smilingblueberry256.chatgpt.site)
 - Public GitHub repository: [Add the team’s repository URL before submission]
 
