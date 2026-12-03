@@ -1,0 +1,398 @@
+<!--
+Student Names: Zulfaruly Ali, Abay Isatay, Kazi Akhmed
+Student IDs: 240116046, 240116017, 240116065
+Course: PED 379 — Web Programming
+Section: [Section number]
+Assignment: Midterm 2 Project
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e2dcc5">
+    <meta
+      name="description"
+      content="CipherQuest is a student learning portal with five-question challenges in four subject chambers."
+    >
+    <title>CipherQuest — Escape the Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="js/questions.js" defer></script>
+    <script src="js/profile.js" defer></script>
+    <script src="js/library.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+
+  <body id="home">
+    <!-- Header -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header wrap">
+      <a class="brand" href="#home" aria-label="CipherQuest, back to home">
+        <span class="mark" aria-hidden="true"></span>
+        <span>
+          <strong>CipherQuest</strong>
+          <small>Escape the Academy</small>
+        </span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#subjects">Subjects</a>
+        <a href="#progress">My Progress</a>
+        <a href="#resources">Study Resources</a>
+      </nav>
+
+      <a class="button outline" href="#profile">Create profile</a>
+    </header>
+
+    <main id="main" class="wrap">
+      <!-- Introduction -->
+      <section class="hero dark-panel" id="how-it-works" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span aria-hidden="true"></span>
+            Short challenges, steady progress
+          </p>
+
+          <h1 id="hero-title">
+            Learn a little.
+            <br>
+            <em>Unlock a lot.</em>
+          </h1>
+
+          <p class="hero-description">
+            Practice computer science, math, science and history with five-question challenges.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#subjects">Start learning</a>
+            <a class="button outline" href="#resources">Find study books</a>
+          </div>
+
+          <p class="scope">
+            4 subject chambers
+            <span aria-hidden="true">◆</span>
+            5 questions each
+          </p>
+        </div>
+      </section>
+
+      <!-- Chambers -->
+      <section class="rooms reveal-on-scroll" id="subjects" aria-labelledby="subjects-title">
+        <div class="section-heading">
+          <h2 id="subjects-title">Choose a chamber</h2>
+          <p>Pick a topic to try a quick question below.</p>
+        </div>
+
+        <div class="room-grid">
+          <a class="room" href="#quick-check" data-chamber="code">
+            <div class="room-art">
+              <img
+                id="chamber-image-code"
+                src="assets/images/code.webp"
+                alt="A green-screen terminal at a desk in the violet library stacks"
+                width="762"
+                height="506"
+              >
+              <span class="room-icon" aria-hidden="true">&lt;/&gt;</span>
+            </div>
+
+            <div class="room-copy">
+              <p class="subject">Computer Science</p>
+              <h3>Code Chamber</h3>
+              <p class="room-description">
+                Explore programming basics and how computers solve problems.
+              </p>
+
+              <div class="room-meta">
+                <span class="status ready">Ready</span>
+                <span class="room-score">5 questions</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="room" href="#quick-check" data-chamber="number">
+            <div class="room-art">
+              <img
+                id="chamber-image-number"
+                src="assets/images/number.webp"
+                alt="A brass compass and geometric solids in a golden library vault"
+                width="762"
+                height="506"
+              >
+              <span class="room-icon" aria-hidden="true">#</span>
+            </div>
+
+            <div class="room-copy">
+              <p class="subject">Mathematics</p>
+              <h3>Number Vault</h3>
+              <p class="room-description">
+                Build confidence with patterns, numbers and practical logic.
+              </p>
+
+              <div class="room-meta">
+                <span class="status ready">Ready</span>
+                <span class="room-score">5 questions</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="room" href="#quick-check" data-chamber="element">
+            <div class="room-art">
+              <img
+                id="chamber-image-element"
+                src="assets/images/element.webp"
+                alt="Glass flasks and a botanical specimen in the cyan science stacks"
+                width="762"
+                height="506"
+              >
+              <span class="room-icon" aria-hidden="true">◈</span>
+            </div>
+
+            <div class="room-copy">
+              <p class="subject">Science</p>
+              <h3>Element Lab</h3>
+              <p class="room-description">
+                Review everyday scientific ideas through short questions.
+              </p>
+
+              <div class="room-meta">
+                <span class="status ready">Ready</span>
+                <span class="room-score">5 questions</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="room" href="#quick-check" data-chamber="time">
+            <div class="room-art">
+              <img
+                id="chamber-image-time"
+                src="assets/images/time.webp"
+                alt="A brass hourglass and old manuscripts in the red-brown archive"
+                width="762"
+                height="506"
+              >
+              <span class="room-icon" aria-hidden="true">⧖</span>
+            </div>
+
+            <div class="room-copy">
+              <p class="subject">History</p>
+              <h3>Time Archive</h3>
+              <p class="room-description">
+                Connect key events, timelines and historical context.
+              </p>
+
+              <div class="room-meta">
+                <span class="status ready">Ready</span>
+                <span class="room-score">5 questions</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Progress -->
+      <section class="panel progress reveal-on-scroll" id="progress" aria-labelledby="progress-title">
+        <div class="section-heading compact">
+          <h2 id="progress-title">Your progress</h2>
+          <p id="progress-note">Saved on this browser.</p>
+        </div>
+
+        <dl class="metrics">
+          <div>
+            <dt>Rooms completed</dt>
+            <dd id="rooms-completed">0 / 4</dd>
+          </div>
+
+          <div>
+            <dt>Experience</dt>
+            <dd>
+              <span id="experience">0</span>
+              <small>XP</small>
+            </dd>
+          </div>
+
+          <div>
+            <dt>Keys collected</dt>
+            <dd id="keys-collected">0 / 4</dd>
+          </div>
+
+          <div>
+            <dt>Best answers</dt>
+            <dd id="best-answers">0 / 20</dd>
+          </div>
+        </dl>
+      </section>
+
+      <div class="form-grid reveal-on-scroll">
+        <!-- Learner profile -->
+        <section class="panel" id="profile" aria-labelledby="profile-title">
+          <div class="section-heading">
+            <h2 id="profile-title">Create your learner profile</h2>
+            <p>Choose your preferred chamber. Your name and preference stay in this browser.</p>
+          </div>
+
+          <form id="profile-form" novalidate>
+            <label for="full-name">Full name</label>
+            <input
+              id="full-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              maxlength="80"
+              placeholder="e.g. Alex Morgan"
+              required
+              aria-describedby="name-error"
+            >
+            <p
+              class="field-error"
+              id="name-error"
+              data-message="Enter your full name using at least two characters."
+              hidden
+            ></p>
+
+            <label for="university-email">University email</label>
+            <input
+              id="university-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              maxlength="254"
+              placeholder="alex@university.edu"
+              required
+              aria-describedby="email-note email-error"
+            >
+            <p class="field-note" id="email-note">Used to check the email format in this form.</p>
+            <p
+              class="field-error"
+              id="email-error"
+              data-message="Enter a valid university email, such as alex@university.edu."
+              hidden
+            ></p>
+
+            <label for="preferred-subject">Preferred subject</label>
+            <select id="preferred-subject" name="subject" required aria-describedby="subject-error">
+              <option value="">Select a subject</option>
+              <option value="code">Computer Science</option>
+              <option value="number">Mathematics</option>
+              <option value="element">Science</option>
+              <option value="time">History</option>
+            </select>
+            <p
+              class="field-error"
+              id="subject-error"
+              data-message="Choose a preferred subject."
+              hidden
+            ></p>
+
+            <div class="option consent" id="consent-row">
+              <input
+                id="profile-consent"
+                name="consent"
+                type="checkbox"
+                required
+                aria-describedby="consent-error"
+              >
+              <label for="profile-consent">
+                I agree to save my name and preferred subject on this browser.
+              </label>
+            </div>
+            <p
+              class="field-error"
+              id="consent-error"
+              data-message="Check the box to save your profile on this browser."
+              hidden
+            ></p>
+
+            <button class="button primary" id="profile-submit" type="submit">Create profile</button>
+            <p class="feedback" id="profile-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <!-- Quiz -->
+        <section class="panel dark-panel" id="quick-check" aria-labelledby="quiz-title">
+          <div class="section-heading">
+            <h2 id="quiz-title" tabindex="-1">Chamber challenge</h2>
+            <p>Answer five questions. Score at least four to earn a chamber key.</p>
+          </div>
+
+          <div class="quiz-scene">
+            <img
+              id="quiz-art"
+              src="assets/images/code.webp"
+              alt="A green-screen terminal at a desk in the violet library stacks"
+              width="762"
+              height="506"
+              loading="lazy"
+            >
+          </div>
+
+          <p id="quiz-room" class="question-room" hidden></p>
+          <progress
+            id="quiz-progress"
+            class="quiz-progress"
+            value="0"
+            max="5"
+            aria-label="Questions answered"
+            hidden
+          ></progress>
+          <p id="quiz-intro">Choose a chamber to begin, or start with Code Chamber.</p>
+          <button class="button outline" id="quiz-start" type="button">Start Code Chamber</button>
+
+          <form id="quiz-form" novalidate hidden>
+            <fieldset id="quiz-options">
+              <legend id="quiz-question"></legend>
+            </fieldset>
+
+            <button class="button outline" id="quiz-check" type="submit">Check answer</button>
+            <button class="button primary" id="quiz-next" type="button" hidden>Next question</button>
+          </form>
+
+          <p class="feedback" id="quiz-feedback" role="status" aria-live="polite"></p>
+
+          <div class="quiz-actions" id="quiz-actions" hidden>
+            <button class="button outline" id="quiz-restart" type="button">Play again</button>
+            <a id="quiz-resource" href="#resources">Find study books</a>
+          </div>
+        </section>
+      </div>
+
+      <!-- Study resources -->
+      <section class="panel resources reveal-on-scroll" id="resources" aria-labelledby="resources-title">
+        <div class="section-heading">
+          <h2 id="resources-title">Study resources</h2>
+          <p>
+            Find books for your next chamber with live results from
+            <a class="source-link" href="https://openlibrary.org/">Open Library</a>.
+          </p>
+        </div>
+
+        <form id="resource-form" novalidate>
+          <label for="resource-query">Book title or topic</label>
+          <div class="resource-search">
+            <input
+              id="resource-query"
+              name="query"
+              type="search"
+              minlength="2"
+              maxlength="80"
+              placeholder="e.g. computer science"
+              required
+              aria-describedby="resource-status"
+            >
+            <button class="button primary" id="resource-submit" type="submit">Search books</button>
+          </div>
+        </form>
+
+        <p id="resource-status" role="status" aria-live="polite">Enter at least two characters to search.</p>
+        <ul class="resource-results" id="resource-results" aria-busy="false"></ul>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="wrap site-footer">
+      <p>CipherQuest · PED 379 Web Programming</p>
+      <a href="#home">Back to top</a>
+    </footer>
+  </body>
+</html>
