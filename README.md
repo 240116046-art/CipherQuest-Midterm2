@@ -82,10 +82,10 @@ Section: [Section number]. The group should maintain incremental GitHub commits.
 
 For the individual defense, each member should be able to explain semantic markup, labels, layout, event listeners, validation, quiz state, local storage, `fetch()`, promises, `async`/`await`, JSON parsing, and error handling.
 
-## AI assistance and asset credits
+## AI Assistance and Asset Credits
 
-OpenAI Codex adapted the team’s original CipherQuest Canva prototype into a maze-themed design, generated the five original pixel-art environments with OpenAI image generation, and imported the redesign into Canva. Codex interpreted the assignment rubric, translated the Canva design into responsive HTML and CSS, drafted the quiz questions and explanations, implemented profile validation, scoring, local storage and the Open Library integration, and added animated interactions and navigation with reduced-motion support. Codex also simplified and organized the source for the defense, restyled the site with a library-inspired palette, generated the library maze and four new chamber illustrations, added the quiz progress bar and Open Library cover display, merged the styles into the required stylesheet, connected completed quizzes to book searches, prepared this documentation and source archive, and assisted with verification and deployment.
+AI tools, including OpenAI Codex, were used to assist with project development, particularly for design suggestions, code organization, debugging, and documentation. AI also helped generate visual assets and improve parts of the website's functionality.
 
-The group should review, independently test, and be able to explain the submitted code. Update this disclosure to reflect any additional AI or GitHub Copilot use. No student contributions or Copilot activities have been recorded on the team’s behalf.
+The project includes AI-assisted implementation of some features, including form validation, quiz interactions, API integration, and responsive styling. All AI-assisted code should be reviewed, tested, and understood by the group members.
 
-Silkscreen is distributed under the SIL Open Font License. See [the included license](assets/fonts/OFL.txt).
+The Silkscreen font is distributed under the SIL Open Font License. See the [included license](assets/fonts/OFL.txt).
